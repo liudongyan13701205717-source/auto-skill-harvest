@@ -1,9 +1,12 @@
 # auto-skill-harvest
 
-An OpenCode skill (Hermes-style): at the end of each round of work, the agent
-autonomously decides whether this round produced reusable **procedural
-knowledge** (workflows, checklists, decision rules), and if so writes or merges
-it into a skill that future sessions can auto-trigger.
+An OpenCode skill (Hermes-style), **v2.0.0 — now bilingual**: English is the
+main file (`SKILL.md`), Chinese archived as `SKILL.zh.md`.
+
+At the end of each round of work, the agent autonomously decides whether the
+round produced reusable **procedural knowledge** (workflows, checklists,
+decision rules), and if so writes or merges it into a skill that future
+sessions can auto-trigger.
 
 ## Features
 
@@ -17,7 +20,7 @@ it into a skill that future sessions can auto-trigger.
 
 ## Install
 
-Copy the `SKILL.md` into your skills directory, one folder per skill:
+Copy the skill folder into your skills directory, one folder per skill:
 
 - Windows (OpenCode desktop): `C:\Users\<you>\.config\opencode\skills\auto-skill-harvest\SKILL.md`
 - Linux/macOS: `~/.config/opencode/skills/auto-skill-harvest/SKILL.md`
@@ -28,11 +31,15 @@ recognized in the same session right after writing).
 
 ## Notes
 
-- The example in SKILL.md references a gno knowledge base at
-  `D:\知识库管理\`; adapt that path/rule to whatever passive knowledge base you
-  use, or remove the reference.
+- The examples reference a gno knowledge base at `D:\知识库管理\`; adapt that
+  path/rule to whatever passive knowledge base you use, or remove the reference.
 - Quality bar follows the skill-curator conventions (imperative description,
   `Skip unless:` gates, ≤150 lines).
+
+## Versions
+
+- **2.0.0** — English main file + Chinese archive (`SKILL.zh.md`); bilingual triggers in description.
+- **1.0.0** — initial Chinese version.
 
 ## License
 
